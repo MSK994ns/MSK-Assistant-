@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "MSK Assistant",
+  "version": "5.0.0",
+  "description": "Full-screen Hinglish roast overlay with optional weird sound.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Launch MSK Assistant"
+  }
+}

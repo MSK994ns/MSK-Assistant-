@@ -1,0 +1,1 @@
+Manifest V3 project. Runtime: manifest.json, background.js, overlay.js.

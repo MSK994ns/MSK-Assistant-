@@ -1,0 +1,6 @@
+{
+  "version": "5.0.0",
+  "soundAutostart": true,
+  "soundVolume": "safely capped",
+  "pauseResume": true
+}
